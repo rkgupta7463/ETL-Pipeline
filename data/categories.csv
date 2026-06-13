@@ -1,0 +1,21 @@
+cat_cku,category_name,isactive
+CAT0011,Fashion & Apparel,true
+CAT0012,Groceries & Essentials,true
+CAT0013,Home & Furniture,true
+CAT0014,Books & Stationery,true
+CAT0015,Consumer Electronics,true
+CAT0016,Beauty & Personal Care,true
+CAT0017,Sports & Outdoors,true
+CAT0018,Toys & Games,true
+CAT0019,Automotive & Tools,true
+CAT020,Health & Wellness,true
+CAT021,Baby Care & Outfits,true
+CAT022,Jewelry & Accessories,true
+CAT023,Pet Supplies,true
+CAT024,Office Supplies,true
+CAT025,Kitchen & Dining,true
+CAT026,Music & Instruments,true
+CAT027,Garden & Outdoor Living,true
+CAT028,Footwear & Shoes,true
+CAT029,Smart Home & Appliances,true
+CAT030,Luggage & Travel Gear,false
